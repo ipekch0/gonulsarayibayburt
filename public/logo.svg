@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <circle cx="256" cy="256" r="248" fill="#BD001E"/>
+  <circle cx="256" cy="256" r="158" fill="#FAF9F7"/>
+  <!-- coffee cup mark, inspired by Gönül Saray1 sign -->
+  <g stroke="#141210" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <!-- steam -->
+    <path d="M232 168c8 12 8 20 0 32" stroke-width="7"/>
+    <path d="M258 160c10 14 10 24 0 38" stroke-width="7"/>
+    <!-- cup body -->
+    <path d="M198 248c8 54 28 78 58 78s50-24 58-78" stroke-width="9"/>
+    <path d="M198 248h116" stroke-width="9"/>
+    <!-- handle -->
+    <path d="M314 258c22 2 34 16 34 34 0 22-14 36-36 38" stroke-width="9"/>
+    <!-- saucer -->
+    <path d="M176 338c20 22 56 34 80 34s60-12 80-34" stroke-width="9"/>
+    <path d="M188 330h136" stroke-width="8"/>
+  </g>
+</svg>

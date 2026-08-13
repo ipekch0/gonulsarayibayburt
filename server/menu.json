@@ -1,0 +1,230 @@
+{
+  "updatedAt": "2026-08-13T17:26:52.588Z",
+  "categories": [
+    "Kahvaltılar",
+    "Evden Gözleme",
+    "Sandviç",
+    "Sıcaklar",
+    "Tostlar",
+    "Yöresel Lezzetler",
+    "Kırmızı Et",
+    "Beyaz Et",
+    "Pizzalar",
+    "Burgerler",
+    "Tatlılar",
+    "Sıcak İçecekler",
+    "Soğuk İçecekler"
+  ],
+  "items": [
+    {
+      "id": "serpe-kahvalti",
+      "name": "Serpme Kahvaltı",
+      "category": "Kahvaltılar",
+      "description": "Peynir çeşitleri, Bayburt balı, helva, zeytin, sigara böreği, patates, sahanda yumurta, mini menemen veya kuymak, termos çay.",
+      "price": 2000,
+      "popular": true,
+      "available": true,
+      "tags": [
+        "2 Kişilik"
+      ]
+    },
+    {
+      "id": "zengin-kahvalti",
+      "name": "Zengin Kahvaltı",
+      "category": "Kahvaltılar",
+      "description": "Geniş peynir seçkisi, Bayburt loru, gözleme, sucuk tava, sahanda yumurta ve daha fazlası.",
+      "price": 0,
+      "popular": true,
+      "available": true,
+      "tags": [
+        "4 Kişilik"
+      ]
+    },
+    {
+      "id": "sicak-kahvalti",
+      "name": "Sıcak Kahvaltı",
+      "category": "Kahvaltılar",
+      "description": "Mini menemen veya kuymak, dana sucuk, sigara böreği, haşlanmış yumurta, çay ikram.",
+      "price": 0,
+      "popular": false,
+      "available": true,
+      "tags": []
+    },
+    {
+      "id": "kahvalti-tabagi",
+      "name": "Kahvaltı Tabağı",
+      "category": "Kahvaltılar",
+      "description": "Bal, reçel, peynirler, sigara böreği, mini gözleme, meyve ve çay ikram.",
+      "price": 0,
+      "popular": false,
+      "available": true,
+      "tags": []
+    },
+    {
+      "id": "peynirli-gozleme",
+      "name": "Peynirli Gözleme",
+      "category": "Evden Gözleme",
+      "description": "İnce hamur, özenli iç harç — Gönül Sarayı usulü.",
+      "price": 0,
+      "popular": true,
+      "available": true,
+      "tags": []
+    },
+    {
+      "id": "kavurmali-gozleme",
+      "name": "Dana Kavurmalı Gözleme",
+      "category": "Evden Gözleme",
+      "description": "Dana kavurma ile hazırlanan spesiyel gözleme.",
+      "price": 0,
+      "popular": true,
+      "available": true,
+      "tags": [
+        "Spesiyel"
+      ]
+    },
+    {
+      "id": "kuymak",
+      "name": "Kuymak (Mıhlama)",
+      "category": "Sıcaklar",
+      "description": "En orijinalinden, sıcak servis.",
+      "price": 0,
+      "popular": true,
+      "available": true,
+      "tags": [
+        "Yöresel"
+      ]
+    },
+    {
+      "id": "lor-dolmasi",
+      "name": "Lor Dolması",
+      "category": "Yöresel Lezzetler",
+      "description": "Taze yaprak, taze lor ve baharat.",
+      "price": 0,
+      "popular": false,
+      "available": true,
+      "tags": []
+    },
+    {
+      "id": "saray-cokertme",
+      "name": "Saray Çökertme",
+      "category": "Kırmızı Et",
+      "description": "İç bonfile, kapya-yeşil biber, soya sosu, patates cips, süzme yoğurt ve özel soslar.",
+      "price": 0,
+      "popular": true,
+      "available": true,
+      "tags": [
+        "İmza"
+      ]
+    },
+    {
+      "id": "et-fajita",
+      "name": "Et Fajita",
+      "category": "Kırmızı Et",
+      "description": "İç bonfile, sebze, Meksika fasulyesi ve fajita baharatı.",
+      "price": 0,
+      "popular": false,
+      "available": true,
+      "tags": []
+    },
+    {
+      "id": "akcaabat-kofte",
+      "name": "Akçaabat Köfte",
+      "category": "Kırmızı Et",
+      "description": "Izgara sebze, patates, pilav ve makarna ile.",
+      "price": 0,
+      "popular": false,
+      "available": true,
+      "tags": []
+    },
+    {
+      "id": "tavuk-fajita",
+      "name": "Tavuk Fajita",
+      "category": "Beyaz Et",
+      "description": "Göğüs tavuk, sebze, fasulye ve özel soslar.",
+      "price": 0,
+      "popular": false,
+      "available": true,
+      "tags": []
+    },
+    {
+      "id": "karisik-pizza",
+      "name": "Karışık Pizza",
+      "category": "Pizzalar",
+      "description": "Klasik karışık pizza.",
+      "price": 0,
+      "popular": false,
+      "available": true,
+      "tags": []
+    },
+    {
+      "id": "saray-burger",
+      "name": "Saray Burger",
+      "category": "Burgerler",
+      "description": "Gönül Sarayı özel soslu burger.",
+      "price": 0,
+      "popular": true,
+      "available": true,
+      "tags": []
+    },
+    {
+      "id": "kunefe",
+      "name": "Peynirli Fıstıklı Künefe",
+      "category": "Tatlılar",
+      "description": "Sıcak künefe, Antep fıstığı.",
+      "price": 0,
+      "popular": true,
+      "available": true,
+      "tags": []
+    },
+    {
+      "id": "trilece",
+      "name": "Trileçe Karamel",
+      "category": "Tatlılar",
+      "description": "Özel Gönül Sarayı keki, bol süt üzerinde karamel dolgusu.",
+      "price": 0,
+      "popular": true,
+      "available": true,
+      "tags": []
+    },
+    {
+      "id": "tiramisu",
+      "name": "Tiramisu",
+      "category": "Tatlılar",
+      "description": "Espresso, kakao ve özel peynir kreması.",
+      "price": 0,
+      "popular": false,
+      "available": true,
+      "tags": []
+    },
+    {
+      "id": "turk-kahvesi",
+      "name": "Türk Kahvesi",
+      "category": "Sıcak İçecekler",
+      "description": "Köpüklü, usulüne uygun.",
+      "price": 0,
+      "popular": true,
+      "available": true,
+      "tags": []
+    },
+    {
+      "id": "filtre-kahve",
+      "name": "Filtre Kahve",
+      "category": "Sıcak İçecekler",
+      "description": "Taze demleme.",
+      "price": 0,
+      "popular": false,
+      "available": true,
+      "tags": []
+    },
+    {
+      "id": "cay",
+      "name": "Çay",
+      "category": "Sıcak İçecekler",
+      "description": "Demlik veya bardak.",
+      "price": 0,
+      "popular": false,
+      "available": true,
+      "tags": []
+    }
+  ]
+}
